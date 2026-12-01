@@ -32,7 +32,7 @@ Currently, I am focused on strengthening my programming skills and exploring AI-
 
 **Frameworks & Libraries**
 
-<p>   <img src="[https://skillicons.dev/icons?i=fastapi,react,nextjs](https://skillicons.dev/icons?i=fastapi,react,nextjs)" />   <img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge\&logoColor=white)" /> </p>
+<p>   <img src="[https://skillicons.dev/icons?i=fastapi,react,nextjs](https://skillicons.dev/icons?i=fastapi,react,nextjs)" />   <img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />   <img src="[https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge\&logoColor=white)" /> </p>
 
 **Databases & Development Tools**
 
