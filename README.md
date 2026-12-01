@@ -4,7 +4,7 @@
 
 ### Developer | AI & Automation
 
-<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Development;Artificial+Intelligence;AI+Agents+%26+Automation;Continuous+Learning+%26+Innovation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Development;Artificial+Intelligence;AI+Agents+%26+Automation;Continuous+Learning+%26+Innovation)" alt="Professional introduction" />
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Development;Artificial+Intelligence;AI+Agents+%26+Automation;Continuous+Learning+%26+Innovation](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Software+Development;Artificial+Intelligence;AI+Agents+%26+Automation;Continuous+Learning+%26+Innovation)" alt="Professional introduction" />
 
 </div>
 
@@ -28,15 +28,15 @@ Currently, I am focused on strengthening my programming skills and exploring AI-
 
 **Programming Languages**
 
-<p> <img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" /> </p>
+<p>   <img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" /> </p>
 
 **Frameworks & Libraries**
 
-<p> <img src="[https://skillicons.dev/icons?i=fastapi,react,nextjs](https://skillicons.dev/icons?i=fastapi,react,nextjs)" /> <img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)" /> <img src="[https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logoColor=white)" /> </p>
+<p>   <img src="[https://skillicons.dev/icons?i=fastapi,react,nextjs](https://skillicons.dev/icons?i=fastapi,react,nextjs)" />   <img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge\&logoColor=white)" /> </p>
 
 **Databases & Development Tools**
 
-<p> <img src="[https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode](https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode)" /> <img src="[https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white)" /> </p>
+<p>   <img src="[https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode](https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode)" />   <img src="[https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge\&logoColor=white)" /> </p>
 
 ---
 
@@ -66,13 +66,13 @@ Developing web applications while exploring frontend and backend technologies an
 
 <div align="center">
 
-<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=amrita-tanwani&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=amrita-tanwani&show_icons=true&theme=tokyonight&hide_border=true)" />
+<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=amrita-tanwani&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=amrita-tanwani\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
 
-<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=amrita-tanwani&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=amrita-tanwani&layout=compact&theme=tokyonight&hide_border=true)" />
+<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=amrita-tanwani&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=amrita-tanwani\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
 <br/>
 
-<img width="70%" src="[https://streak-stats.demolab.com?user=amrita-tanwani&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=amrita-tanwani&theme=tokyonight&hide_border=true)" />
+<img width="70%" src="[https://streak-stats.demolab.com?user=amrita-tanwani&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=amrita-tanwani\&theme=tokyonight\&hide_border=true)" />
 
 </div>
 
@@ -82,7 +82,7 @@ Developing web applications while exploring frontend and backend technologies an
 
 <div align="center">
 
-<img src="[https://user-images.githubusercontent.com/74038190/212744275-c56a72c2-50b1-45e2-a693-d19d40357766.gif](https://user-images.githubusercontent.com/74038190/212744275-c56a72c2-50b1-45e2-a693-d19d40357766.gif)" width="280" />
+<img src="[https://user-images.githubusercontent.com/74038190/212744275-c56a72c2-50b1-45e2-a693-d19d40357766.gif](https://user-images.githubusercontent.com/74038190/212744275-c56a72c2-50b1-45e2-a693-d19d40357766.gif)" width="280" alt="Developer animation" />
 
 ### Learning. Building. Innovating.
 
@@ -96,13 +96,11 @@ I am open to connecting with developers, exploring new opportunities, and collab
 
 <div align="center">
 
-<a href="[https://github.com/amrita-tanwani](https://github.com/amrita-tanwani)">
-<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" />
-</a>
+<a href="[https://github.com/amrita-tanwani](https://github.com/amrita-tanwani)">   <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" /> </a>
 
 <br/><br/>
 
-<img src="[https://komarev.com/ghpvc/?username=amrita-tanwani&style=flat-square&color=blueviolet](https://komarev.com/ghpvc/?username=amrita-tanwani&style=flat-square&color=blueviolet)" alt="Profile Views" />
+<img src="[https://komarev.com/ghpvc/?username=amrita-tanwani&style=flat-square&color=blueviolet](https://komarev.com/ghpvc/?username=amrita-tanwani\&style=flat-square\&color=blueviolet)" alt="Profile Views" />
 
 </div>
 
