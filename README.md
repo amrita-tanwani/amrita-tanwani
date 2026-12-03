@@ -9,6 +9,7 @@
 </div>
 
 ---
+![React](https://skillicons.dev)
 
 ## About Me
 
