@@ -18,41 +18,58 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Stats card
-        uses: stats-organization/github-readme-stats-action@v2
+      # ---------- stats (light / dark)
+      - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&theme=tokyonight&title_color=7C3AED&icon_color=7C3AED
-          path: profile/stats.svg
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0d1117&text_color=424a53&icon_color=7C3AED
+          path: assets/github-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=A78BFA
+          path: assets/dark/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Top languages card
-        uses: stats-organization/github-readme-stats-action@v2
+      # ---------- top languages (light / dark)
+      - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&theme=tokyonight&title_color=7C3AED
-          path: profile/top-langs.svg
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&bg_color=ffffff&title_color=0d1117&text_color=424a53
+          path: assets/github-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Streak card
-        uses: DenverCoder1/github-readme-streak-stats@main
+      - uses: stats-organization/github-readme-stats-action@v2
         with:
-          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED
-          path: profile/streak.svg
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9
+          path: assets/dark/github-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Contribution snake animation
-        uses: Platane/snk/svg-only@v3
+      # ---------- streak (light / dark)
+      - uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&background=ffffff&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED&stroke=d0d7de&sideNums=0d1117&currStreakNum=0d1117&sideLabels=424a53&dates=6e7781
+          path: assets/github-streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&background=0d1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&stroke=30363d&sideNums=e6edf3&currStreakNum=e6edf3&sideLabels=c9d1d9&dates=8b949e
+          path: assets/dark/github-streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # ---------- contribution snake (light / dark)
+      - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            profile/snake.svg
-            profile/snake-dark.svg?palette=github-dark&color_snake=#7C3AED
+            assets/github-snake.svg?color_snake=#7C3AED
+            assets/dark/github-snake.svg?palette=github-dark&color_snake=#A78BFA
 
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add assets
           git commit -m "Update profile cards" || exit 0
           git push
